@@ -13,4 +13,4 @@ Playwright · JavaScript · Google Apps Script · SQL (PostgreSQL) · Metabase �
 
 ## Links
 - [LinkedIn](https://www.linkedin.com/in/estefania-manrique-7179b2266/)
-- Portfolio *(coming soon)*
+- [Portfolio](https://estefaniamanrique20-ui.github.io/)
